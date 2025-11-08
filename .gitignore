@@ -1,0 +1,37 @@
+# Build directories
+build/
+dist/
+*.bin
+*.elf
+*.map
+
+# ESP-IDF generated files
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Code indexing
+cscope.out
+cscope.out.in
+cscope.out.po
+tags
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
