@@ -1,4 +1,4 @@
-# ESP32-S3 Wake Word Detection with TinyML
+# Voice Trigger: ESP32-S3 with TensorFlow Lite Micro
 
 Real-time wake word detection running entirely on ESP32-S3 using TensorFlow Lite Micro. No cloud required - all AI inference happens on-device.
 
